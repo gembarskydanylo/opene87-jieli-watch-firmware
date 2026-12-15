@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>OpenE87 підключається до годинника E87 по Bluetooth, щоб передати час, налаштування і фото.</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Виберіть фото, яке з'явиться на годиннику.</string>
+</dict></plist>

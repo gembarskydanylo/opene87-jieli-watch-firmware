@@ -1,0 +1,8 @@
+build/
+__pycache__/
+*.pyc
+.DS_Store
+*.ufw
+*.bin
+*.elf
+.venv/
